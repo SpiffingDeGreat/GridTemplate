@@ -1,0 +1,140 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-size: 13px;
+    font-family: "Barlow Semi Condensed", sans-serif;
+}
+
+/* Danile */
+.inercol1{
+    font-size: 10px;
+    height: 250px;
+    width: 680px;
+    background-color: hsl(263, 55%, 52%);
+    background-image: url('images/bg-pattern-quotation.svg');
+}
+.inercol1 h5{
+    font-size: 15px;
+}
+.daniel h5{
+    font-size: 10px;
+}
+.daniel{
+    line-height: 5px;
+}
+.h1{
+    height: 30px;
+    
+}
+
+/* Jonathan */
+.inercol2{
+    background-color: hsl(217, 19%, 35%);
+    font-size: 10px;
+    height: 250px;
+}
+.jonathan{
+    font-size: 10px;
+    line-height: 5px;
+}
+.jonathan h5{
+    font-size: 10px;
+}
+
+
+/* Jeanette */
+.outercol1{
+    background-color: hsl(0, 0%, 100%);
+    font-size: 10px;
+    height: 250px;
+    width: 250px;
+}
+.jeanette{
+    font-size: 10px;
+    line-height: 5px;
+}
+.jeanette h5{
+    font-size: 10px;
+}
+
+
+/* Patrick */
+.outercol2{
+    font-size: 10px;
+    height: 250px;
+    width: 680px;
+    background-color: hsl(219, 29%, 14%);
+    background-image: url('images/bg-pattern-quotation.svg');
+}
+.outercol2 h5{
+    font-size: 15px;
+}
+.patrick h5{
+    font-size: 10px;
+}
+.patrick{
+    line-height: 5px;
+}
+.h1{
+    height: 30px;
+    
+}
+
+
+/* Kira */
+.col2{
+    font-size: 10px;
+    height: 523px;
+    width: 300px;
+    background-color: white;
+    
+}
+.col2 h5{
+    font-size: 15px;
+}
+.kira h5{
+    font-size: 10px;
+}
+.kira{
+    line-height: 5px;
+}
+.h1{
+    height: 30px;
+    
+}
+
+@media(max-width: 500px){
+
+    /* Daniel */
+    .inercol1{
+    height: 400px;
+    width: 300px;
+    
+}
+
+
+/* Jonathan */
+.inercol2{
+    height: 250px;
+    width: 300px;
+}
+
+/* Jeanette */
+.outercol1{
+    height: 230px;
+    width: 300px;
+}
+
+.outercol2{
+   height: 400px;
+    width: 300px;
+}
+
+.col2{
+    height: 450px;
+    
+}
+}
